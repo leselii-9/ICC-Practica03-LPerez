@@ -1,7 +1,6 @@
 # ICC-Practica03-LPerez
 
-
-  Descripción
+## Descripción
 
 Simulación sencilla de una contestadora telefónica con capacidad para 10 mensajes (o la capacidad que se indique). Permite guardar mensajes, "escucharlos" (mostrarlos en pantalla) y marcarlos como escuchados. La práctica ejercita el trabajo con arreglos de objetos.
 
